@@ -1,0 +1,67 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+  /* Viral TikTok/Reels overlay: heavy local fonts (Anton + Montserrat 800/900,
+     downloaded from Google Fonts into studio/fonts/), uppercase white text with a
+     thick black outline and a hard offset shadow. No boxes behind text. */
+  @font-face{font-family:'Anton';src:url('/fonts/anton.woff2') format('woff2');font-weight:400;font-display:swap}
+  @font-face{font-family:'Montserrat';src:url('/fonts/montserrat-800.woff2') format('woff2');font-weight:800;font-display:swap}
+  @font-face{font-family:'Montserrat';src:url('/fonts/montserrat-900.woff2') format('woff2');font-weight:900;font-display:swap}
+  :root{--u:1;
+    --heavy:'Anton','Montserrat','Arial Black','DejaVu Sans',sans-serif;
+    --sans:'Montserrat','Arial Black','DejaVu Sans',sans-serif;
+    --stroke:calc(var(--u)*3px) #000;
+    --stroke-s:calc(var(--u)*1.6px) #000;
+    --hard:calc(var(--u)*4px) calc(var(--u)*4px) 0 #000, 0 calc(var(--u)*2px) calc(var(--u)*14px) rgba(0,0,0,.35);
+    --hard-s:calc(var(--u)*2.5px) calc(var(--u)*2.5px) 0 #000, 0 calc(var(--u)*1px) calc(var(--u)*8px) rgba(0,0,0,.35)}
+  html,body{margin:0;background:#000;overflow:hidden}
+  #stage{position:relative;width:1080px;height:1920px;overflow:hidden}
+  canvas{position:absolute;inset:0;display:block}
+  #fx{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+  #vig{position:absolute;inset:0;background:
+     radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,.38) 100%),
+     linear-gradient(to bottom, rgba(0,0,0,.28) 0%, rgba(0,0,0,0) 22%, rgba(0,0,0,0) 62%, rgba(0,0,0,.55) 100%)}
+  .hud{position:absolute;top:calc(var(--u)*44px);color:#fff;font-family:var(--sans);
+       text-transform:uppercase;-webkit-text-stroke:var(--stroke-s);paint-order:stroke fill;text-shadow:var(--hard-s)}
+  #hl{left:calc(var(--u)*48px)} #hr{right:calc(var(--u)*48px);text-align:right}
+  .lab{font-size:calc(var(--u)*13px);letter-spacing:.18em;font-weight:800;opacity:.95}
+  #val{font-family:var(--heavy);font-size:calc(var(--u)*56px);line-height:1.08;margin-top:calc(var(--u)*4px);
+       transform-origin:left center;white-space:nowrap;-webkit-text-stroke:var(--stroke);text-shadow:var(--hard)}
+  #val .x{color:#FFD600;font-size:.72em;margin-right:.05em}
+  #val sup{font-size:.55em;vertical-align:top;position:relative;top:-.1em}
+  #al{margin-top:calc(var(--u)*10px)} #alv{font-family:var(--heavy);font-size:calc(var(--u)*38px);line-height:1.15;
+       -webkit-text-stroke:var(--stroke);text-shadow:var(--hard)}
+  #status{font-size:calc(var(--u)*30px);font-weight:900;letter-spacing:.05em;margin-top:calc(var(--u)*5px)}
+  #sub{margin-top:calc(var(--u)*5px)}
+  #cap{position:absolute;left:5%;right:5%;bottom:calc(var(--u)*150px);text-align:center;color:#fff;
+       font-family:var(--heavy);text-transform:uppercase;letter-spacing:.015em;
+       font-size:calc(var(--u)*54px);line-height:1.14;
+       -webkit-text-stroke:var(--stroke);paint-order:stroke fill;text-shadow:var(--hard)}
+  #cap .hl,.hud .hl,#title .hl{color:#FFD600}
+  #card{position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);min-width:calc(var(--u)*320px);max-width:70%;
+        padding:calc(var(--u)*26px) calc(var(--u)*34px);border-radius:calc(var(--u)*14px);background:rgba(14,18,32,.78);
+        border:1px solid rgba(255,255,255,.14);color:#fff;font-family:var(--sans);
+        font-size:calc(var(--u)*20px);line-height:1.45;text-align:center;box-shadow:0 12px 40px rgba(0,0,0,.45)}
+  #card h4{margin:0 0 .6em;font-size:.62em;letter-spacing:.22em;font-weight:800;opacity:.85;text-transform:uppercase}
+  #card b{font-family:var(--heavy);font-weight:400;font-size:2.2em;color:#fff}
+  #title{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;
+         font-family:var(--heavy);letter-spacing:.1em;font-size:calc(var(--u)*68px);
+         text-transform:uppercase;-webkit-text-stroke:var(--stroke);paint-order:stroke fill;text-shadow:var(--hard);opacity:0}
+</style></head>
+<body>
+<div id="stage">
+  <canvas id="c"></canvas>
+  <div id="vig"></div>
+  <svg id="fx" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none"></svg>
+  <div id="title"></div>
+  <div class="hud" id="hl"><div class="lab" id="ll"></div><div id="val"></div>
+    <div id="al"><div class="lab" id="all"></div><div id="alv"></div></div></div>
+  <div class="hud" id="hr"><div class="lab" id="rl"></div><div id="status"></div><div class="lab" id="sub"></div></div>
+  <div id="card"></div>
+  <div id="cap"></div>
+</div>
+<script src="/three.min.js"></script>
+<script src="/kit.js"></script>
+<script src="/shots.js"></script>
+<script>window.KAZ_READY = true;</script>
+</body></html>

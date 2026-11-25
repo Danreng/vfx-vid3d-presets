@@ -1,0 +1,344 @@
+{
+  "voice": "/home/hatch/workspace/user/files/mi__suegra_video.mp3",
+  "duration": 35.866,
+  "frames": 1076,
+  "fps": 30,
+  "speech_segments": [
+    [
+      0.0,
+      2.34
+    ],
+    [
+      2.74,
+      3.62
+    ],
+    [
+      3.87,
+      5.66
+    ],
+    [
+      6.02,
+      9.46
+    ],
+    [
+      9.87,
+      10.68
+    ],
+    [
+      11.08,
+      11.63
+    ],
+    [
+      12.14,
+      12.87
+    ],
+    [
+      13.28,
+      13.58
+    ],
+    [
+      13.99,
+      14.55
+    ],
+    [
+      14.85,
+      15.78
+    ],
+    [
+      16.15,
+      16.64
+    ],
+    [
+      16.85,
+      18.77
+    ],
+    [
+      19.08,
+      19.75
+    ],
+    [
+      20.02,
+      24.54
+    ],
+    [
+      24.93,
+      25.5
+    ],
+    [
+      25.91,
+      26.34
+    ],
+    [
+      26.75,
+      28.05
+    ],
+    [
+      28.35,
+      28.75
+    ],
+    [
+      29.04,
+      29.68
+    ],
+    [
+      30.09,
+      33.15
+    ],
+    [
+      33.52,
+      35.87
+    ]
+  ],
+  "phrases": [
+    {
+      "i": 1,
+      "text": "Mi suegra viene de México para el Thanksgiving.",
+      "start": 0.0,
+      "end": 2.34,
+      "words": 8,
+      "sentence_end": true,
+      "window_start": 0.0,
+      "window_end": 2.74
+    },
+    {
+      "i": 2,
+      "text": "Y no viene sola:",
+      "start": 2.74,
+      "end": 4.29,
+      "words": 4,
+      "sentence_end": false,
+      "window_start": 2.74,
+      "window_end": 4.29
+    },
+    {
+      "i": 3,
+      "text": "viene con cinco maletas.",
+      "start": 4.29,
+      "end": 5.66,
+      "words": 4,
+      "sentence_end": true,
+      "window_start": 4.29,
+      "window_end": 6.02
+    },
+    {
+      "i": 4,
+      "text": "En el aeropuerto la veo llegar empujando un carrito que parece mudanza.",
+      "start": 6.02,
+      "end": 10.68,
+      "words": 12,
+      "sentence_end": true,
+      "window_start": 6.02,
+      "window_end": 11.08
+    },
+    {
+      "i": 5,
+      "text": "Yo sonrío…",
+      "start": 11.08,
+      "end": 11.63,
+      "words": 2,
+      "sentence_end": true,
+      "window_start": 11.08,
+      "window_end": 12.14
+    },
+    {
+      "i": 6,
+      "text": "por fuera.",
+      "start": 12.14,
+      "end": 12.87,
+      "words": 2,
+      "sentence_end": true,
+      "window_start": 12.14,
+      "window_end": 13.28
+    },
+    {
+      "i": 7,
+      "text": "Primera maleta:",
+      "start": 13.28,
+      "end": 14.92,
+      "words": 2,
+      "sentence_end": false,
+      "window_start": 13.28,
+      "window_end": 14.92
+    },
+    {
+      "i": 8,
+      "text": "queso.",
+      "start": 14.92,
+      "end": 15.27,
+      "words": 1,
+      "sentence_end": true,
+      "window_start": 14.92,
+      "window_end": 15.27
+    },
+    {
+      "i": 9,
+      "text": "Segunda:",
+      "start": 15.27,
+      "end": 16.16,
+      "words": 1,
+      "sentence_end": false,
+      "window_start": 15.27,
+      "window_end": 16.16
+    },
+    {
+      "i": 10,
+      "text": "chiles y mole.",
+      "start": 16.16,
+      "end": 16.64,
+      "words": 3,
+      "sentence_end": true,
+      "window_start": 16.16,
+      "window_end": 16.85
+    },
+    {
+      "i": 11,
+      "text": "Tercera:",
+      "start": 16.85,
+      "end": 17.75,
+      "words": 1,
+      "sentence_end": false,
+      "window_start": 16.85,
+      "window_end": 17.75
+    },
+    {
+      "i": 12,
+      "text": "tortillas y más tortillas.",
+      "start": 17.75,
+      "end": 19.75,
+      "words": 4,
+      "sentence_end": true,
+      "window_start": 17.75,
+      "window_end": 20.02
+    },
+    {
+      "i": 13,
+      "text": "Cuarta maleta:",
+      "start": 20.02,
+      "end": 20.6,
+      "words": 2,
+      "sentence_end": false,
+      "window_start": 20.02,
+      "window_end": 20.6
+    },
+    {
+      "i": 14,
+      "text": "dulces,",
+      "start": 20.6,
+      "end": 20.95,
+      "words": 1,
+      "sentence_end": false,
+      "window_start": 20.6,
+      "window_end": 20.95
+    },
+    {
+      "i": 15,
+      "text": "café y una olla que,",
+      "start": 20.95,
+      "end": 22.34,
+      "words": 5,
+      "sentence_end": false,
+      "window_start": 20.95,
+      "window_end": 22.34
+    },
+    {
+      "i": 16,
+      "text": "según ella,",
+      "start": 22.34,
+      "end": 23.04,
+      "words": 2,
+      "sentence_end": false,
+      "window_start": 22.34,
+      "window_end": 23.04
+    },
+    {
+      "i": 17,
+      "text": "es reliquia de familia.",
+      "start": 23.04,
+      "end": 24.54,
+      "words": 4,
+      "sentence_end": true,
+      "window_start": 23.04,
+      "window_end": 24.93
+    },
+    {
+      "i": 18,
+      "text": "¿Y la quinta?",
+      "start": 24.93,
+      "end": 25.5,
+      "words": 3,
+      "sentence_end": true,
+      "window_start": 24.93,
+      "window_end": 25.91
+    },
+    {
+      "i": 19,
+      "text": "Vacía.",
+      "start": 25.91,
+      "end": 26.34,
+      "words": 1,
+      "sentence_end": true,
+      "window_start": 25.91,
+      "window_end": 26.75
+    },
+    {
+      "i": 20,
+      "text": "«Es para llevarme lo que sobre»,",
+      "start": 26.75,
+      "end": 28.71,
+      "words": 6,
+      "sentence_end": false,
+      "window_start": 26.75,
+      "window_end": 28.71
+    },
+    {
+      "i": 21,
+      "text": "dice,",
+      "start": 28.71,
+      "end": 29.35,
+      "words": 1,
+      "sentence_end": false,
+      "window_start": 28.71,
+      "window_end": 29.35
+    },
+    {
+      "i": 22,
+      "text": "toda seria.",
+      "start": 29.35,
+      "end": 30.45,
+      "words": 2,
+      "sentence_end": true,
+      "window_start": 29.35,
+      "window_end": 30.45
+    },
+    {
+      "i": 23,
+      "text": "Esa noche,",
+      "start": 30.45,
+      "end": 31.15,
+      "words": 2,
+      "sentence_end": false,
+      "window_start": 30.45,
+      "window_end": 31.15
+    },
+    {
+      "i": 24,
+      "text": "el pavo gringo terminó bañado en mole.",
+      "start": 31.15,
+      "end": 33.95,
+      "words": 7,
+      "sentence_end": true,
+      "window_start": 31.15,
+      "window_end": 33.95
+    },
+    {
+      "i": 25,
+      "text": "El mejor Thanksgiving de nuestras vidas.",
+      "start": 33.95,
+      "end": 35.87,
+      "words": 6,
+      "sentence_end": true,
+      "window_start": 33.95,
+      "window_end": 35.87
+    }
+  ]
+}

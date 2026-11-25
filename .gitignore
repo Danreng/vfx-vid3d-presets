@@ -1,0 +1,26 @@
+# Dependencias (se reinstalan con setup.sh)
+node_modules/
+.venv/
+
+# Videos y salidas de render
+*.mp4
+*.mov
+*.wav
+**/out/
+**/frames/
+
+# Capturas temporales y hojas de control
+**/stills/
+*.sheet.jpg
+qa_sheet.jpg
+**/render2d/fin*.png
+**/render2d/v2-*.png
+**/render2d/sc*.png
+**/render2d/qc-*.png
+
+# Cachés y temporales
+__pycache__/
+*.pyc
+.cache/
+.DS_Store
+*.log
